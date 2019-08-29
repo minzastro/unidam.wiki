@@ -30,7 +30,7 @@ Files `model_fitter.f90` and `Solve_NonLin.f90` contain FORTRAN modules that sho
 Obtaining model file
 --------------------
 
-**Link goes here**
+[Download here](http://www2.mps.mpg.de/homes/mints/unidam.html)
 Other model files are being produced. 
 
 Input data
