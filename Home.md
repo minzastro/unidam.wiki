@@ -8,7 +8,7 @@ described in [Mints&Hekker (2017)](https://arxiv.org/abs/1705.00963) and [Mints&
 
 Installation
 ============
-(Installation)
+[Install](Installation)
 Input data
 ==========
 
