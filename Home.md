@@ -4,7 +4,7 @@ UniDAM
 ======
 
 A Unified tool to estimate Distances, Ages, and Masses (UniDAM) is
-described in [Mints&Hekker (2017)](https://arxiv.org/abs/1705.00963) and [Mints&Hekker (2018](https://arxiv.org/abs/1804.06578)
+described in [Mints&Hekker (2017)](https://arxiv.org/abs/1705.00963) and [Mints&Hekker (2018)](https://arxiv.org/abs/1804.06578)
 
 Installation
 ============
