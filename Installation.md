@@ -19,10 +19,10 @@ UniDAM runs on Python version 3.6 and above. Earlier Python3 versions are not te
 * colorlog
 * FORTRAN compiler
 
-Building `model_fitter` module
+Building FORTRAN modules
 ------------------------------
 
-Files `model_fitter.f90` and `Solve_NonLin.f90` contain FORTRAN modules that should be compiled into python extension using f2py tool from numpy. 
+Files `model_fitter.f90`, `Solve_NonLin.f90` and `extra_functions.f90` contain FORTRAN modules that should be compiled into python extension using f2py tool from numpy. This can be achieved using `core/build_fortran.sh` script.
 
 Obtaining model file
 --------------------
